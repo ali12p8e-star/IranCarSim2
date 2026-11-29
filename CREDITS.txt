@@ -1,0 +1,18 @@
+Car model: "1994 Peugeot 405 GLX (facelift version)" by Mehrdad995
+Source: https://sketchfab.com/3d-models/1994-peugeot-405-glx-facelift-version-b9b69099434c45bdb3265417dd720752
+License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Keep this credit if you publish the game.
+
+Car model: "Vehicle_Pride - Los Angeles Crimes" by Villanueva-Jonatan (vj32621)
+Source: https://sketchfab.com/3d-models/vehicle-pride-los-angeles-crimes-aac345a64be7487a8879f13a8ab78aae
+License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Changes: textures downscaled, scaled to real size, wheels set up for the in-game vehicle.
+Keep this credit if you publish the game.
+
+Character model: "3D Rigged Cristiano Ronaldo Al Nassr" by Lean_Lo1786
+Source: https://sketchfab.com/3d-models/3d-rigged-cristiano-ronaldo-al-nassr-1424fba6eedb4d54a2621284f149a96c
+License: CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+Changes: textures downscaled (max 1024 px) and re-encoded; animated in-game by code.
+Keep this credit if you publish the game.
+
+Triumph motorbike: triumph_motorbike.glb provided by the project owner (source: Sketchfab download - check the original author/licence before publishing).

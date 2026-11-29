@@ -1,0 +1,27 @@
+راه‌اندازی گیت‌هاب (فقط یک بار)
+
+۱) ساخت کلید امضا (keystore) — فقط یک بار، و برای همیشه نگهش دار
+   Java (JDK 17) لازم است. در CMD:
+   keytool -genkeypair -v -keystore release.keystore -alias irancar -keyalg RSA -keysize 2048 -validity 10000
+   رمز را یادداشت کن. این فایل را هرگز در گیت‌هاب نگذار و گمش نکن:
+   اگر عوض شود، کاربران باید بازی را حذف و دوباره نصب کنند و ذخیره‌شان پاک می‌شود.
+
+۲) تبدیل به base64 (ویندوز CMD):
+   certutil -encode release.keystore ks.txt
+   محتوای ks.txt را بدون خطوط BEGIN/END کپی کن.
+   (لینوکس/مک: base64 -w0 release.keystore)
+
+۳) در گیت‌هاب: Settings > Secrets and variables > Actions > New repository secret
+   ANDROID_KEYSTORE_BASE64 = متن base64
+   ANDROID_KEY_ALIAS       = irancar
+   ANDROID_KEY_PASSWORD    = رمز کلید
+
+۴) کد را push کن، بعد برای انتشار:
+   git tag v10.1
+   git push origin v10.1
+   بعد از چند دقیقه APK در بخش Releases همان ریپو آماده است و لینکش را به همه بده.
+
+نکته‌ها:
+ - مخزن را Public بگذار تا همه بتوانند از Releases دانلود کنند.
+ - کاربران باید «نصب از منبع ناشناس» را برای مرورگر/فایل‌منیجر روشن کنند.
+ - هر انتشار جدید را با تگ بالاتر بزن (v10.2، v10.3 ...) تا آپدیت روی نسخهٔ قبلی نصب شود.

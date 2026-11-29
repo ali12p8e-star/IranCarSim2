@@ -1,0 +1,7 @@
+* text=auto
+*.glb binary
+*.ttf binary
+*.png binary
+*.jpg binary
+*.ogg binary
+*.wav binary
